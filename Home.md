@@ -1,1 +1,1 @@
-Welcome to the portfolio wiki!
+[9/3/18](https://github.com/athakrar1/portfolio/wiki/Week-of-9-3-18)
