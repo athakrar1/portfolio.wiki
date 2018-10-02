@@ -5,3 +5,5 @@ Tuesday: We spent Tuesday trying to figure out why our gate wasn’t receiving P
 Wednesday: On Wednesday, my partner and I work on transferring our files over to a new image. We did so using a flash drive, which proved to create issues. This is because we ended up transferring image configuration code that was outdated, and was the cause of many of our issues. After figuring this out, my partner and I redownloaded code from GitHub, set up our image once again, and began coding. 
 
 I was out sick on Thursday and Friday.
+
+[[images/IMG_2601.JPG]]
