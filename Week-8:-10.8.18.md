@@ -1,4 +1,4 @@
-Monday:
+Monday: Continued setting up tablets. 
 
 Tuesday:
 
