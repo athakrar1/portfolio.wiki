@@ -1,5 +1,5 @@
-Monday: Continued setting up tablets. 
+Monday: Began setting up VNC on personal tablets. Involved connecting surface tablet to Raspberry Pi using an ethernet cable, and editing configuration and IP address settings on the monitor so we were able to communicate with the board in a uniform way. I finished first so I spent the rest of class helping others set up their surface tablets. 
 
-Tuesday:
+Tuesday: Continued setting up tablets. My partner and I began using the VNC set-up to control the robotic arm. We spent much of the time working to understand the PyCharm IDE and interfacing the tablets and the Raspberry Pis. After this, we ran into problems with the circuit no longer accepting signals from our tablet (solved by editing some of our VNC configurations). Finally, we were able to run our code and it worked for the most part. However, it seemed that we were unable to communicate with the pneumatic cylinder set up, meaning the arm was unable to move up and down to pick up the balls.
 
 Wednesday-Friday: Absent
