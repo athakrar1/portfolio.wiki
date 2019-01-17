@@ -1,5 +1,7 @@
--motor testing. We changed the parameters, ports, and found that the only thing that affected our work was the current. That, and the “setMaxSpeed” function. This was because it seemed that since we wanted it to move so fast that it was unable to process our commands and simply  twitched. 
--Learned about “overcurrent” , edited accel and decel current and found that none of them did anything. 
+Monday:
+We spent the entirety of the period testing our motors. This entailed changing the parameters, ports, and found that the only thing that affected its motion was the current. That parameter, and the “setMaxSpeed” function. This was because it seemed that since we wanted it to move so fast that it was unable to process our commands and simply  twitched. Through our experimentation and research, we learned about “overcurrent.” We used this knowledge to edit our overcurrent, and accel and decel currents, to see if that affected anything. They didn't.  
+
+
 -For the current – we sent so much that our motor was overloaded and stalled. Det that it wasn’t an issue with the Slush or motor itself because we changed ports. At the end, we decided to switch out the slush engine because it seemed as if it was sending corrupted signals that were not what we intended. 
 
 Tuesday: 
