@@ -5,6 +5,7 @@ Tuesday:
 Tested a new image on Harlow’s slush engine and raspberry pi test board setup. We used his image with Wade’s Motor Test code on it, in a way that was supposed to be configured properly. As we tested our motor on the setup, it appeared to work. Motor Test worked perfectly, so we switched to the simple_move.py file. The move function worked as we adjusted speed and distance, but the run function would not work. We learned that it had to import stepper in a specific way, and we decided that since it worked on the MotorTest file, it should not be any different on the simple move. With that, we switched back to our old image, to see if that would work on the new slush setup. If it did, we would know the issue with our project was in our hardware, rather than the software. However, when we put the new image in, we ended up having similar results. Both the move and run functions did not work properly. While the speed and direction was consistent, both functions did not work when there were two consecutive commands sent, ending at different distances every time, no matter the command sent. We were still unable to solve this problem and will continue trying to work on that tomorrow. 
 
 Wednesday: 
+FINISH
 
 [[images/IMG_4039.JPG]]
 Image: Multi-interface board set-up. This has cypress version Miles plugged in, but we soon changed it to version 2. 
