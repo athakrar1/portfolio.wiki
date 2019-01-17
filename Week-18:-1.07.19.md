@@ -8,7 +8,7 @@ Wednesday:
 To zero the encoder, we had to move the arm to its largest position. Because our main.py code hadn't been fully updated to adhere to the new cypress code, we tried to use the simple_move.py file. However, we didn't realize that we had opened a new project and all of our settings were set back to the default. After spending the majority of the period troubleshooting this and trying to reconfigure PyCharm, we realized that we were in a new project and opened our old project. When we ran our code, we encountered an error saying that there was a communication issue in the SPI channel between the Slush engine and Raspberry Pi. Our first thought was that the physical connections were not correct, and switched out a faulty set of header pins found between the multi-interface board and the slush. Further testing was planned for Thursday. 
 
 [[images/IMG_4038.JPG]]
-Image: Arm set up. This was after we were testing the motor and it hit its maximum point at which we were unable to test with our set up any longer.
+Image: Arm set-up. This was after we were testing the motor and it hit its maximum point at which we were unable to test with our set up any longer.
  
 Thursday: Absent. 
  
