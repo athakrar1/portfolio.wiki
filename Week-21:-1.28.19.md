@@ -17,3 +17,5 @@ continued working on servo code
 -plugged in a new servo. it was always engaged, but seemed to not be receiving a signal. it would engage even when we weren't running our code
 -tried doug's code that worked on his set-up at home. it didn't work/produced the same results as our code. confused:?
 -plugged in a logic analyzer and weren't able to pick any signals up
+
+Friday: Helping out with DPEA interviews at La Colina Junior High School all day. 
