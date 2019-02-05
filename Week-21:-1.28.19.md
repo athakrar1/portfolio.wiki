@@ -21,3 +21,4 @@ Friday: Helping out with DPEA interviews at La Colina Junior High School all day
 Figure 1: found Kyle Cekada's brother!
 [[images/IMG_4238.JPG]]
 Figure 2: Found Alexa Hellman's brother!
+[not sure why the photos are upside down?]
