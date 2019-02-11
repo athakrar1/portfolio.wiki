@@ -1,3 +1,4 @@
+[FINISH THIS]
 Monday: 
 
 Working on making the encoders work. Last Friday, my partner worked on an external console that was specifically for testing. However it seemed she (working with a mentor) was not able to figure out what was wrong. Today, we started off the period rewriting Miles's read encoder function, thinking that maybe his code was incorrect. We found our bit commands using the encoder spec sheet. Our new code didn't work, either. Then, we went back to the set up to test older versions of the code but it seems that nothing was working. In the end, we found that there was something happening with the channels -- that being, that the various encoder connectors could not be connected all at once. However, when there were only two or even one plugged in, they would work and read back the location points perfectly. Tomorrow we will continue troubleshooting.
