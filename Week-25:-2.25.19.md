@@ -9,3 +9,6 @@ We continued to find encoder values for our various positions. After discussion 
 
 Thursday: 
 Determined that our encoder trigger wasn't working because we were missing a delay between reading the encoder and setting a trigger. That was a little bit frustrating but I'm glad we got it working! We spent the rest of the period troubleshooting our encoder triggers which seemed to be inconsistent at times, and then we started writing the actual code that would move the arm to its various positions! This required testing our arm movements in respect to preset encoder values, and determining whether it was all feasible for our arm to do without putting too much torque on the joints' motors.
+
+Friday: 
+Absent due to an out-of-town college interview!
