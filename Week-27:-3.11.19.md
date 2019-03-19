@@ -2,7 +2,7 @@ Monday:
 The encoders are working again! We continued testing our code and found another problem -- it seemed like it wasn't stopping at the right place. We couldn't figure out why, because it didn't seem like the cypress was sending out commands for it to stop. After looking more into it, we were unable to determine what was happening. 
 
 Tuesday: 
-My partner and I finally got our 
+Absent
 
 Wednesday: 
 We found that there was something happening with our arm, now, which was like a "phantom trigger." Our arm would stop halfway through its path, but would not trigger. Then, we would run it again, and it would reach its trigger point. This happened consistently both when it went downwards, and when it went upwards. The phantom stopping points were consistent, but were different depending on the direction our arm moved. We were baffled, after determining that this wasn't due to a sleep timing out or a preset stop value that we had overlooked. We also added bubblewrap to our project so it would be less likely to self destruct during testing periods.
