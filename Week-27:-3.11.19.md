@@ -1,4 +1,5 @@
 Monday: 
+The encoders are working again! We continued testing our code and found another problem -- it seemed like it wasn't stopping at the right place. We couldn't figure out why, because it didn't seem like the cypress was sending out commands for it to stop. After looking more into it, we were unable to determine what was happening. 
 
 Tuesday: 
 My partner and I finally got our 
