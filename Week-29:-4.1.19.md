@@ -15,3 +15,7 @@ Wednesday:
 
 Thursday:
 Edited some bugs in our code. using an oscilloscope, we tried to see if signals were being sent to the square and circle plates. after confirming that the oscilloscope settings were correct and seeing what the signals are supposed to look like by connecting it to the kundts tube, we headed to our machine and did some different kinds of testing. it seemed like the plates were not receiving signals. then, we switched to see if the cypress chip was sending signals to our signal processor. We looked at the cypress schematic to determine what the correct pins were and hooked up our logic analyzer, and we will be analyzing the signals tomorrow. 
+
+Friday:
+Tested the kundts tube code on our set up to see if it was a problem with our software or our hardware — the code should work with any version of the firmware on the cypress and other chips on our project. Since there were a lot of factors that had been changed, we tried doing it on their image but it wasn’t really working because there was a lot extra, and a lot missing, and we didn’t want to alter their environment. 
+
