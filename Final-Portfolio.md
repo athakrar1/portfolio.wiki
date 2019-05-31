@@ -8,6 +8,6 @@ Beyond this, I also got to learn how to use C code to program cypress chips and 
 
 When our encoders didn't work, we spent months developing and testing cypress code until they did. When our plates didn't work, when our encoders didn't work again, when our servo didn't work, when our kivy didn't work -- well, throughout the year we have had some of the most bizarre and inexplainable issues with our project and working through these have taught me patience and perseverance. 
 
-[[images/Screen Shot 2019-05-31 at 2.26.28 PM.JPG]]
+[[images/IMG_LOL.JPG]]
 
 My time in the DPEA has been incredible, and this past year has truly been the experience that has wrapped up my senior year nicely. I have learned to be a better thinker, a better learner, and a better engineer through my time here and I will always be grateful for that. 
